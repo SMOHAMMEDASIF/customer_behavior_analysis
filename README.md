@@ -1,7 +1,7 @@
 # 📊 Customer Behavior Analysis
 
 ## Overview
-This project demonstrates the end-to-end workflow of a **Customer Behavior Analysis project**, including **data loading, exploration, cleaning, SQL querying, visualization in Power BI, report generation, and presentation creation**.  
+This project demonstrates the end-to-end workflow of a **Customer Behavior Analysis project**, including **data loading, exploration, cleaning, SQL querying, visualization in Power BI, and report generation**.  
 It showcases practical skills in **Python, SQL, Power BI, and business reporting**, making it suitable for recruiters and portfolio display.
 
 ---
@@ -22,7 +22,6 @@ The project uses a **customer and sales dataset** containing information such as
 - **MySQL** – Running SQL queries on the dataset  
 - **Power BI** – Creating interactive dashboards and visualizations  
 - **Excel** – Optional data validation and cleaning  
-- **Gamma** – Creating presentation slides from the report  
 - **Libraries**: pandas, numpy, matplotlib, seaborn, sqlalchemy
 
 ---
@@ -54,9 +53,6 @@ The project uses a **customer and sales dataset** containing information such as
 6. **Report Creation**  
    - Summarized findings from EDA, SQL, and Power BI analysis in a **structured report**.
 
-7. **Presentation Using Gamma**  
-   - Created a **slide deck** highlighting insights and visualizations for stakeholders.
-
 ---
 
 ## Dashboard Highlights
@@ -71,18 +67,14 @@ The project uses a **customer and sales dataset** containing information such as
 - Cleaned and structured dataset ready for analysis  
 - Key insights extracted via Python and SQL queries  
 - Interactive Power BI dashboard for business decision-making  
-- Professional report and presentation summarizing findings
+- Professional report summarizing findings
 
 ---
 
-## How to Run
+## Contact
+- **Email:** smohammedasif7861@gmail.com  
+- **LinkedIn:** [linkedin.com/in/mohammedasif123](https://www.linkedin.com/in/mohammedasif123/)
 
-### Prerequisites
-- Python 3.x  
-- MySQL installed locally or via cloud  
-- Power BI Desktop  
+---
 
-### Steps
-1. Clone the repository:  
-```bash
-git clone https://github.com/SMOHAMMEDASIF/customer-behavior-analysis.git
+> 🚀 This project highlights skills in **Python, SQL, Power BI, data cleaning, visualization, and reporting**, focused on understanding **customer behavior** — ideal for recruiters and data analytics portfolios.
